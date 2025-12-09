@@ -1,0 +1,22 @@
+.navbar{
+    background-color: orange;
+}
+/* Make all buttons coral pink (matches orange) */
+.btn,
+.btn-primary,
+.btn-danger,
+.btn-outline-success {
+  background-color: #ff6f91 !important;  /* coral pink */
+  border-color: #ff6f91 !important;
+  color: white !important;
+}
+
+/* Hover effect: slightly deeper coral */
+.btn:hover,
+.btn-primary:hover,
+.btn-danger:hover,
+.btn-outline-success:hover {
+  background-color: #ff577c !important;
+  border-color: #ff577c !important;
+  color: white !important;
+}

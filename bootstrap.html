@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="data:image/png;base64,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"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oïshi</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://kit.fontawesome.com/f154911d47.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid">
+        <span style="font-size: 80px">&#127836;</span>
+        <a class="navbar-brand" href="#">Oïshi</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">Link</a></li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Dropdown
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+            <button class="btn btn-outline-success" type="submit">
+              Search
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <br />
+    <div class="container-fluid">
+      <div class="row"><div clas="coll"></div></div>
+    </div>
+    <!DOCTYPE html>
+    <html lang="en">
+      <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>oishi Hero Section</title>
+        <!-- Bootstrap 5 CDN -->
+        <link
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+        />
+        <style>
+          .hero-section {
+            background-color: #f5f5f5;
+            padding: 60px 0;
+            background-image: url("https://www.transparenttextures.com/patterns/circles.png"); /* soft circle pattern */
+          }
+          .hero-image {
+            border-radius: 25px;
+            width: 100%;
+            max-width: 480px;
+            object-fit: cover;
+          }
+          .hero-title {
+            font-size: 42px;
+            font-weight: 700;
+          }
+          .hero-sub {
+            font-size: 18px;
+            color: #666;
+          }
+        </style>
+      </head>
+      <body>
+        <section class="hero-section">
+          <div class="container">
+            <div class="row align-items-center">
+              <!-- Left Column -->
+              <div class="col-md-6 mb-4">
+                <h1 class="hero-title">Welcome to Oïshi !</h1>
+                <p class="hero-sub">
+                  Serving fresh and delicious sushi made with passion!
+                </p>
+                <a href="#" class="btn btn-danger btn-lg mt-3">Order Now</a>
+              </div>
+              <!-- Right Column -->
+              <div class="col-md-6 d-flex justify-content-center">
+                <img
+                  src="https://thumbs.dreamstime.com/b/luxury-sushi-platter-nigiri-rolls-black-stone-tray-elegant-assortment-japanese-sushi-including-nigiri-maki-rolls-371788398.jpg"
+                  alt="Food"
+                  class="hero-image shadow"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+      </body>
+    </html>
+    <style>
+      .card-hover {
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+      }
+      .card-hover:hover {
+        transform: scale(1.06);
+        box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+        z-index: 10;
+      }
+    </style>
+    <div class="container py-5">
+      <div class="row g-4">
+        <!-- Card 1 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="card card-hover h-100" style="width: 18rem">
+            <img
+              src="https://i0.wp.com/www.craftycookbook.com/wp-content/uploads/2024/03/img_4829-1.jpg?w=1600&ssl=1"
+              alt=""
+              class="card-img-top"
+            />
+            <div class="card-body">
+              <h5 class="card-title">California Rolls</h5>
+              <p class="card-text">
+                a popular type of uramaki (inside-out sushi roll) that typically
+                contains imitation crab meat, avocado, and cucumber, with the
+                rice on the outside, often sprinkled with sesame seeds or fish
+                roe
+              </p>
+              <a href="#" class="btn btn-primary">Order now</a>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="card card-hover h-100" style="width: 18rem">
+            <img
+              src="https://cdn.foodfaithfitness.com/uploads/2025/02/a-crunchy_roll_sushi-feature-2-1000x1500.jpeg"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">Crunchy Rolls</h5>
+              <p class="card-text">
+                a popular American-style sushi roll known for its contrasting
+                textures, primarily the result of shrimp tempura inside and
+                tempura flakes (tenkasu) or toasted panko on the outside
+              </p>
+              <a href="#" class="btn btn-primary">Order now</a>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="card card-hover h-100" style="width: 18rem">
+            <img
+              src="https://content.fun-japan.jp/renewal-prod/cms/articles/content/batchsalmonsushi004jpg_2021-02-25-10-40-07.jpg"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">Salmon Rolls</h5>
+              <p class="card-text">
+                simple rolls like the Salmon Hosomaki (nori on the outside,
+                single-ingredient filling)
+              </p>
+              <a href="#" class="btn btn-primary">Order now</a>
+            </div>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="card card-hover h-100" style="width: 18rem">
+            <img
+              src="https://doobydobap.com/wp-content/uploads/2021/06/Futomaki-1.jpg"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">Futomaki</h5>
+              <p class="card-text">
+                Traditional Japanese "fat rolled sushi" known for its large
+                size, colorful appearance, and variety of harmonious fillings
+              </p>
+              <a href="#" class="btn btn-primary">Order now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ========================= CONTACT BOX ========================= -->
+    <div class="container my-5">
+      <div class="p-5 rounded shadow-lg" style="background: #ffffff">
+        <h2 class="text-center mb-4">Contact Us</h2>
+        <p class="text-center text-muted mb-4">
+          Have questions or want to place a custom order? Send us a message and
+          we’ll get back to you quickly.
+        </p>
+        <form class="row g-4">
+          <!-- Full Name -->
+          <div class="col-md-6">
+            <label class="form-label">Full Name</label>
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Enter your name"
+            />
+          </div>
+          <!-- Email -->
+          <div class="col-md-6">
+            <label class="form-label">Email Address</label>
+            <input
+              type="email"
+              class="form-control"
+              placeholder="example@email.com"
+            />
+          </div>
+          <!-- Phone -->
+          <div class="col-md-6">
+            <label class="form-label">Phone Number</label>
+            <input type="text" class="form-control" placeholder="Optional" />
+          </div>
+          <!-- Subject -->
+          <div class="col-md-6">
+            <label class="form-label">Subject</label>
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Order, Inquiry, Feedback..."
+            />
+          </div>
+          <!-- Message -->
+          <div class="col-12">
+            <label class="form-label">Message</label>
+            <textarea
+              class="form-control"
+              rows="5"
+              placeholder="Write your message here"
+            ></textarea>
+          </div>
+          <!-- Button -->
+          <div class="text-center">
+            <button type="submit" class="btn btn-primary btn-lg px-5 mt-3">
+              Send Message
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <!-- ========================= FOOTER ========================= -->
+    <footer class="mt-5 py-4 text-center text-white" style="background: #222">
+      <div class="container">
+        <h5 class="mb-2">Oïshi Sushi</h5>
+        <p class="text-muted mb-3" style="color: #ccc !important">
+          Serving fresh and delicious sushi made with passion.
+        </p>
+        <div class="d-flex justify-content-center gap-3 mb-3">
+          <a href="#" class="text-white text-decoration-none">Home</a>
+          <a href="#" class="text-white text-decoration-none">Menu</a>
+          <a href="#" class="text-white text-decoration-none">Contact</a>
+          <a href="#" class="text-white text-decoration-none">About</a>
+        </div>
+        <p class="text-muted mb-0" style="color: #aaa !important">
+          © 2025 Oïshi Sushi — All Rights Reserved
+        </p>
+      </div>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+      integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
